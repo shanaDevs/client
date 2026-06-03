@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SWARNA CEMENT DISTRIBUTORS",
+  title: "SMART DISTRIBUTORS",
   description: "LANWA CEMENT — sales, invoices, and outstanding management.",
   icons: {
     icon: "/logo.svg",

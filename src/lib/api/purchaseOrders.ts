@@ -107,7 +107,7 @@ export function defaultLanwaPOForm(): LanwaPOFormData {
   const pad = (n: number) => String(n).padStart(2, '0');
   return {
     orderDate: now.toISOString().slice(0, 10),
-    distributorName: 'SWARNA CEMENT DISTRIBUTORS',
+    distributorName: 'SMART DISTRIBUTORS',
     distributorCode: 'DSO-236',
     paymentMode: '',
     supplyMode: 'FACTORY',
