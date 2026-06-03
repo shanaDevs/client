@@ -29,7 +29,7 @@ export function AppLogo({ size = 'md', showWordmark = false, className, collapse
       >
         <Image
           src="/logo.svg"
-          alt="Swarna Cement"
+          alt="SMART"
           width={dim.img}
           height={dim.img}
           className="h-full w-full object-cover"
@@ -38,7 +38,7 @@ export function AppLogo({ size = 'md', showWordmark = false, className, collapse
       </div>
       {showWordmark && !collapsed && (
         <div className="min-w-0">
-          <p className="truncate text-xs font-bold leading-tight text-sidebar-foreground">Swarna Cement</p>
+          <p className="truncate text-xs font-bold leading-tight text-sidebar-foreground">SMART</p>
           <p className="text-[10px] font-bold uppercase tracking-widest text-primary">Lanwa Cement</p>
         </div>
       )}
